@@ -9,5 +9,5 @@
  * SPREADSHEET_ID in any frontend file.
  */
 window.LOC_CONFIG = Object.freeze({
-  API_URL: 'https://script.google.com/macros/s/AKfycbzR0WcQNCQVpP7Gf9sit84Gj7gQ-V6twv1luR6_yxfC0yOTn9mgc1AJnUdIK354TscSQQ/exec'
+  API_URL: 'https://script.google.com/macros/s/AKfycbxSjFCbuO-FOcjei0r6L1FwhjVghX0X9RHJ7IeP9o0V8Qrv4aqyafcx4581n42dS3Q/exec'
 });
